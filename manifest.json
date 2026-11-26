@@ -1,0 +1,13 @@
+{
+  "format": "trg-manifest-v1",
+  "dataVersion": 1,
+  "threeDVersion": 1,
+  "changelog": "初始基线：158 条故障 / 6 车型 / 3D 全量（与 IPA v1.0.0 内置一致）",
+  "patches": [],
+  "threeD": {
+    "version": 1,
+    "file": "assets/tesla3d-v1.html",
+    "sha256": "90d3b2177d5f87e6341fb073684c6688b5f64b42bac0f99a9f42bc58a7011198",
+    "bytes": 4443733
+  }
+}
