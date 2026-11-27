@@ -1,8 +1,8 @@
 {
   "format": "trg-manifest-v1",
   "dataVersion": 2,
-  "threeDVersion": 2,
-  "changelog": "v1.0.2 精密部件深度维修：新增 13 条拆解级条目——驱动电机轴承更换、逆变器功率模块、减速器齿隙/齿轮油/旋变信号、油封渗漏；电池模组级更换、包体密封渗水、采样线束腐蚀、高压维修开关、汇流排热损伤、碳纤维转子护套等（158→171 条）",
+  "threeDVersion": 3,
+  "changelog": "v1.0.2 精密部件深度维修：新增 13 条拆解级条目——驱动电机轴承更换、逆变器功率模块、减速器齿隙/齿轮油/旋变信号、油封渗漏；电池模组级更换、包体密封渗水、采样线束腐蚀、高压维修开关、汇流排热损伤、碳纤维转子护套等（158→171 条）；3D 页同步新增 13 条故障的部件过滤映射（3D v3）",
   "patches": [
     {
       "from": 1,
@@ -13,9 +13,9 @@
     }
   ],
   "threeD": {
-    "version": 2,
-    "file": "assets/tesla3d-v2.html",
-    "sha256": "9f6bf12034ace6351114c7b803dfb17e6de7bcc16dcfcf3a6a32ae11288b4e3e",
-    "bytes": 4444977
+    "version": 3,
+    "file": "assets/tesla3d-v3.html",
+    "sha256": "5563a58a384506f246f58f80deab0cb771faad38b1e485375f80d121d2ea2394",
+    "bytes": 4446883
   }
 }
