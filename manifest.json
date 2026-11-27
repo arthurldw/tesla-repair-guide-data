@@ -1,8 +1,8 @@
 {
   "format": "trg-manifest-v1",
   "dataVersion": 2,
-  "threeDVersion": 8,
-  "changelog": "v1.0.6 更新：操作演示动画与故障操作步骤全面对齐——演示节拍数=操作步骤数、字幕逐拍显示真实步骤标题（含专业标记）、计数显示「步骤 X/N」；此前手写脚本仅覆盖 14 条且与步骤库不一致，其余故障为通用动作演示，现已全部 171 条步骤驱动（3D v8）",
+  "threeDVersion": 9,
+  "changelog": "v1.0.7 更新：3D 拆解页修复序号点击——点数字即可选中对应部件（新增屏幕空间数字命中，触屏更宽容），GLB 精密件（驱动电机/逆变器/卡钳/电芯/压缩机）序号徽章不再丢失；改进转向机、ABS/ESC、iBooster、充电控制器、PCS2、膨胀阀、冷却液泵等部件造型，更贴近实物且易于分辨（3D v9）",
   "patches": [
     {
       "from": 1,
@@ -13,9 +13,9 @@
     }
   ],
   "threeD": {
-    "version": 8,
-    "file": "assets/tesla3d-v8.html",
-    "sha256": "c817e14ef132d5518263ccc7e9b0ce7c1c0a648bb6b9d6e331954ff7f21a5063",
-    "bytes": 4633140
+    "version": 9,
+    "file": "assets/tesla3d-v9.html",
+    "sha256": "faf2b50c5c37d949e83b24f5e50583b171632ca71a0bc4c201f4a0d436a2a6ca",
+    "bytes": 4639149
   }
 }
