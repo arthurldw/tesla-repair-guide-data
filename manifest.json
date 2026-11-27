@@ -1,9 +1,17 @@
 {
   "format": "trg-manifest-v1",
-  "dataVersion": 1,
+  "dataVersion": 2,
   "threeDVersion": 2,
-  "changelog": "v1.0.1 iPhone 适配修复：3D 页布局自适应无纵向溢出、双指缩放不再误旋转、底部控件避开 Home Indicator 安全区；故障数据不变（3D v2 整文件更新）",
-  "patches": [],
+  "changelog": "v1.0.2 精密部件深度维修：新增 13 条拆解级条目——驱动电机轴承更换、逆变器功率模块、减速器齿隙/齿轮油/旋变信号、油封渗漏；电池模组级更换、包体密封渗水、采样线束腐蚀、高压维修开关、汇流排热损伤、碳纤维转子护套等（158→171 条）",
+  "patches": [
+    {
+      "from": 1,
+      "to": 2,
+      "file": "patches/data-v2.json",
+      "sha256": "3ee452397dec1f0937484d6007f7e8f25f08f0626c81c236c199b2edeb6f5483",
+      "bytes": 58134
+    }
+  ],
   "threeD": {
     "version": 2,
     "file": "assets/tesla3d-v2.html",
