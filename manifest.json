@@ -2,7 +2,7 @@
   "format": "trg-manifest-v1",
   "dataVersion": 1,
   "threeDVersion": 2,
-  "changelog": "v2：iPhone 适配修复——3D 页布局自适应无纵向溢出、双指缩放不再误旋转、底部控件避开 Home Indicator 安全区；故障数据不变",
+  "changelog": "v1.0.1 iPhone 适配修复：3D 页布局自适应无纵向溢出、双指缩放不再误旋转、底部控件避开 Home Indicator 安全区；故障数据不变（3D v2 整文件更新）",
   "patches": [],
   "threeD": {
     "version": 2,
