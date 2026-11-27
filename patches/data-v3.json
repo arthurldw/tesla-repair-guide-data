@@ -1,0 +1,33 @@
+{
+  "format": "trg-patch-v1",
+  "from": 2,
+  "to": 3,
+  "notes": "v1.0.8 更新：「3D 拆解」功能更名为「3D 图示」（应用页签、标题与说明文字同步更名，3D v10 / 数据 v3）",
+  "upsertFaults": [],
+  "deleteFaultIds": [],
+  "upsertVehicles": [
+    {
+      "id": "MY-JUN",
+      "name": "Model Y 焕新版（Juniper）",
+      "years": "2025–2026",
+      "made": "上海国产",
+      "priority": "P0",
+      "note": "在华销量最大车型；3D 图示模型已按 4797×1920×1624 / 轴距 2890 校准"
+    }
+  ],
+  "deleteVehicleIds": [],
+  "upsertCircuits": [],
+  "deleteCircuitIds": [],
+  "upsertEmergencies": [],
+  "deleteEmergencyIds": [],
+  "scalarUpdates": {
+    "vehicle": {
+      "brand": "Tesla",
+      "model": "多车型维修指南",
+      "market": "中国大陆",
+      "primaryVariant": "Model Y / Model 3 / Model S / Model X · 按年款区分",
+      "scope": "覆盖在华正式销售的全部四款车型；3D 图示当前按 Model Y 焕新版校准，其余车型逐步扩展",
+      "evidence": "乘联分会 2025 年零售数据：Model Y 425,337 辆；Model S/X 2026-05-10 全球停产"
+    }
+  }
+}
