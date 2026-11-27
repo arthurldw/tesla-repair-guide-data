@@ -1,8 +1,8 @@
 {
   "format": "trg-manifest-v1",
   "dataVersion": 2,
-  "threeDVersion": 6,
-  "changelog": "v1.0.4 更新：3D 页详情面板新增「本故障操作步骤」完整文字（966 步全文注入，不点部件也能读）；维修步骤文字在 App 内不再被截断；更新说明移至「数据更新」页常显，3D 页不再显示更新入口（3D v6）",
+  "threeDVersion": 7,
+  "changelog": "v1.0.5 更新：3D 页移除「自动旋转」与「免责声明」按钮（免责声明与进入 App 时的门禁合并去重，不再重复弹出/提供入口）；修复手机端「展开详情」把手在滚动时错位插进步骤文字中间的 bug——把手现在固定在面板顶部（3D v7）",
   "patches": [
     {
       "from": 1,
@@ -13,9 +13,9 @@
     }
   ],
   "threeD": {
-    "version": 6,
-    "file": "assets/tesla3d-v6.html",
-    "sha256": "bbad0c408d4225be5d8a47533753ea267902c5417eece3be098bfdd4025f5e9e",
-    "bytes": 4642733
+    "version": 7,
+    "file": "assets/tesla3d-v7.html",
+    "sha256": "78aa0260afcff5372734f6266a8bf91f51b8c887575f4bb64a13902103b8e43e",
+    "bytes": 4637840
   }
 }
