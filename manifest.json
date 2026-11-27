@@ -1,8 +1,8 @@
 {
   "format": "trg-manifest-v1",
   "dataVersion": 2,
-  "threeDVersion": 4,
-  "changelog": "v1.0.3 更新提示与手机端阅读优化：检查更新成功后新增「更新内容」卡片，主页新增已更新横幅（含完整更新说明）；3D 页手机端详情面板默认加高并可一键展开/收起，维修步骤文字不再被折叠（3D v4）",
+  "threeDVersion": 5,
+  "changelog": "v1.0.4 更新：修复维修步骤文字被截断（现完整换行显示）；3D 页新增「ℹ 更新说明」入口——可经增量更新下发的更新提示，点顶栏按钮查看当前数据包版本与本次更新内容；手机端详情面板展开/收起保持可用（3D v5）",
   "patches": [
     {
       "from": 1,
@@ -13,9 +13,9 @@
     }
   ],
   "threeD": {
-    "version": 4,
-    "file": "assets/tesla3d-v4.html",
-    "sha256": "0ed0be59adbfb0e596703cea033b0a99afc439e23b9c3cfc131d26260147ea63",
-    "bytes": 4448438
+    "version": 5,
+    "file": "assets/tesla3d-v5.html",
+    "sha256": "25abe3a076bde4b04019f148ca690256dfe4948fb91df51398ab590c6de818cb",
+    "bytes": 4450212
   }
 }
