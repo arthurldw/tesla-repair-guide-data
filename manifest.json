@@ -1,8 +1,8 @@
 {
   "format": "trg-manifest-v1",
-  "dataVersion": 4,
-  "threeDVersion": 13,
-  "changelog": "v1.1.5 图示更新：统一数据链——故障页部件列表/序号/高亮与演示动画改为同一数据源（diagram.nodes），消除 54 条故障「列表与动画不一致」（3D v13）",
+  "dataVersion": 5,
+  "threeDVersion": 14,
+  "changelog": "v1.1.8 图示大改：车门玻璃/升降器/密封条/天窗排水管/顶棚/镀银天幕/尾门玻璃/AI4 摄像头 18 个新拆解子件，车窗与天窗类故障演示从「只指门」变为真实拆装；列表/徽章/动画三序统一；演示镜头拉近、参照件压暗（数据 v5 / 3D v14）",
   "patches": [
     {
       "from": 1,
@@ -24,13 +24,20 @@
       "file": "patches/data-v4.json",
       "sha256": "c1203af88d59dde158456e37ce174aa0de336fec14c1d118cbe902ab8047a67e",
       "bytes": 22755
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "file": "patches/data-v5.json",
+      "sha256": "3850a71ea121c6f625211584e8139afeeb6ab3671cb88028be8d44bbd78ae243",
+      "bytes": 38368
     }
   ],
   "threeD": {
-    "version": 13,
-    "file": "assets/tesla3d-v13.html",
-    "sha256": "db033f77a184f7003cbf2c975af5ae60e40bc65a2cc1a17310976d24d0e73d87",
-    "bytes": 4680024
+    "version": 14,
+    "file": "assets/tesla3d-v14.html",
+    "sha256": "73e37048a42e05ec065f164b4aeb16f115ab8db0b4457690794249063e25572f",
+    "bytes": 4686723
   },
   "changelogHistory": [
     "v1.1.5 图示更新：统一数据链——故障页部件列表/序号/高亮与演示动画改为同一数据源（diagram.nodes），消除 54 条故障「列表与动画不一致」（3D v13）",
