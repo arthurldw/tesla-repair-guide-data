@@ -1,8 +1,8 @@
 {
   "format": "trg-manifest-v1",
   "dataVersion": 4,
-  "threeDVersion": 12,
-  "changelog": "v1.1.4 图示更新：演示动画全面重做——每步演示部件与动作改为构建期显式脚本（与操作步骤逐字对应），修正部件映射失效与错位（3D v12）",
+  "threeDVersion": 13,
+  "changelog": "v1.1.5 图示更新：统一数据链——故障页部件列表/序号/高亮与演示动画改为同一数据源（diagram.nodes），消除 54 条故障「列表与动画不一致」（3D v13）",
   "patches": [
     {
       "from": 1,
@@ -27,12 +27,13 @@
     }
   ],
   "threeD": {
-    "version": 12,
-    "file": "assets/tesla3d-v12.html",
-    "sha256": "f4d461eaf0e1c5fbdb6c31b72fc620cf6b7b6e276f4985e6f5fb7ef9c94159d1",
-    "bytes": 4681218
+    "version": 13,
+    "file": "assets/tesla3d-v13.html",
+    "sha256": "db033f77a184f7003cbf2c975af5ae60e40bc65a2cc1a17310976d24d0e73d87",
+    "bytes": 4680024
   },
   "changelogHistory": [
+    "v1.1.5 图示更新：统一数据链——故障页部件列表/序号/高亮与演示动画改为同一数据源（diagram.nodes），消除 54 条故障「列表与动画不一致」（3D v13）",
     "v1.1.4 图示更新：演示动画全面重做——每步演示部件与动作改为构建期显式脚本（与操作步骤逐字对应），修正部件映射失效与错位（3D v12）",
     "v1.1.3 图示更新：演示动画与操作步骤逐一对齐（步骤语义匹配部件、检查类步骤改为定位指示不再乱拆、修正 99 处失效部件引用）（3D v11）",
     "v1.1.0 数据更新：新增告警码（DTC）速查 50 条、扭矩规格 28 条（数据 v4）",
