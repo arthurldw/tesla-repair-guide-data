@@ -1,14 +1,14 @@
 {
   "format": "trg-app-release-v1",
-  "version": "1.1.18",
-  "build": 28,
-  "changelog": "v1.1.18：新增「下载中转」页，可自选 Gitee 直链（国内免梯子）或 App Store 渠道升级 App；渠道地址由作者在数据端配置，未配置时显示即将开放。",
-  "installGuide": "升级方式：点「选择下载方式」进入下载中转页，按提示操作。Gitee 直链国内可直连、无需梯子；下载 IPA 后用巨魔（TrollStore）安装覆盖即可，本地数据不会丢失。注意：本页「检查更新」只更新故障数据/3D/插图，不升级 App 本身。",
+  "version": "1.1.19",
+  "build": 29,
+  "changelog": "v1.1.18：新增「下载中转」页，可自选 Gitee 直链（国内免梯子）或 App Store 渠道升级 App。v1.1.19：Gitee 下载渠道已实装，进入中转页即可看到可点的下载按钮。",
+  "installGuide": "升级方式：点「选择下载方式」进入下载中转页 → 点 Gitee 直链「前往下载」 → 用巨魔（TrollStore）安装覆盖 IPA，本地数据不会丢失。国内直连、无需梯子。注意：本页「检查更新」只更新故障数据/3D/插图，不升级 App 本身。",
   "channels": {
     "gitee": "https://gitee.com/arthurldw/tesla-repair-guide-data/raw/main/releases/TeslaRepairGuide.ipa",
     "appStore": "",
     "note": "渠道地址留空 = 即将开放；作者填入 URL 后 App 自动显示可点击入口，无需重装。",
-    "giteeNote": "国内直连免梯子 · 当前 v1.1.18（build 28）· 下载 IPA 后用巨魔安装覆盖，本地数据不丢失"
+    "giteeNote": "国内直连免梯子 · 当前 v1.1.19（build 29）· 下载 IPA 后用巨魔安装覆盖，本地数据不丢失"
   },
   "publishedAt": "2026-11-30"
 }
