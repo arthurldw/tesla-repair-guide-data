@@ -1,14 +1,14 @@
 {
   "format": "trg-app-release-v1",
-  "version": "1.1.20",
-  "build": 30,
-  "changelog": "v1.1.20：移除维修步骤内的插图展示，步骤页改为更简洁的纯文字排版（3D 图示与电路图不受影响）。",
+  "version": "1.1.21",
+  "build": 31,
+  "changelog": "v1.1.21：修复「右上角进维修记录闪退」与「记入维修记录保存不上」两个问题；首页更新提示改为弹出卡片（带关闭按钮），不再常驻顶部。",
   "installGuide": "升级方式：点「选择下载方式」进入下载中转页 → 点 Gitee 直链「前往下载」 → 用巨魔（TrollStore）安装覆盖 IPA，本地数据不会丢失。国内直连、无需梯子。注意：本页「检查更新」只更新故障数据/3D/插图，不升级 App 本身。",
   "channels": {
     "gitee": "https://gitee.com/arthurldw/tesla-repair-guide-data/raw/main/releases/TeslaRepairGuide.ipa",
     "appStore": "",
     "note": "渠道地址留空 = 即将开放；作者填入 URL 后 App 自动显示可点击入口，无需重装。",
-    "giteeNote": "国内直连免梯子 · 当前 v1.1.20（build 30）· 下载 IPA 后用巨魔安装覆盖，本地数据不丢失"
+    "giteeNote": "国内直连免梯子 · 当前 v1.1.21（build 31）· 下载 IPA 后用巨魔安装覆盖，本地数据不丢失"
   },
   "publishedAt": "2026-11-30"
 }
