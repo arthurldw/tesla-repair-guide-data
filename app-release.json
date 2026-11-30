@@ -1,0 +1,8 @@
+{
+  "format": "trg-app-release-v1",
+  "version": "1.1.13",
+  "build": 23,
+  "changelog": "v1.1.13：每次打开 App 自动检查数据更新（发现新数据自动下载应用，无需手动点按钮）；新增 App 新版本提示与数据源连接状态；告警码速查改为纯文字并置于导航栏左侧。",
+  "installGuide": "巨魔（TrollStore）用户升级：请到 IPA 分发页下载最新 TeslaRepairGuide.ipa，用巨魔安装覆盖即可，本地数据不会丢失。注意：本页「检查更新」按钮只更新故障数据，不升级 App 本身。",
+  "publishedAt": "2026-11-30"
+}
